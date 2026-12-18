@@ -1,0 +1,17 @@
+/build/
+.gradle/
+.idea/
+*.apk
+*.aab
+*.zip
+*.idsig
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+*.pk8
+.env*
+local.properties
+keystore.properties
+__pycache__/
