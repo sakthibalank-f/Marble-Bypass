@@ -55,6 +55,8 @@ The app checks for UID 0, enforcing SELinux, a root process context in the expec
 
 The app uses fixed commands and paths. It requests no Android permissions, keeps no persistent root shell, and makes no changes to file permissions or SELinux policy. Android protects tile binding with `BIND_QUICK_SETTINGS_TILE`. Root access is a separate, powerful grant.
 
+Ofc use at your own risk.
+
 ## Build and test
 
 Use Linux with JDK 21, Python 3, zip, Android SDK Platform 36 and Build Tools 36.0.0. Set `ANDROID_HOME` to the SDK directory.
