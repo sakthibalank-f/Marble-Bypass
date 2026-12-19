@@ -8,10 +8,6 @@ Marble Bypass lets you request bypass charging and resume normal charging from a
 
 The app shows the charging flag reported by the kernel. That flag alone cannot confirm electrical isolation of the battery. The command checks have been tested with simulated files. The APK has yet to be tested on a physical phone.
 
-## Download v1.0 beta
-
-[Download APK](https://github.com/sakthibalank-f/Marble-Bypass/raw/refs/heads/main/downloads/v1/MarbleBypass.apk) · [Source ZIP](https://github.com/sakthibalank-f/Marble-Bypass/raw/refs/heads/main/downloads/v1/MarbleBypass-source.zip) · [SHA-256 checksums](https://github.com/sakthibalank-f/Marble-Bypass/blob/main/downloads/v1/SHA256SUMS.txt)
-
 ## Before you install
 
 - Confirm your device reports `marble` or `marblein` and your kernel supports the Xiaomi `smart_chg` interface described below. A matching model name alone is insufficient.
